@@ -9,9 +9,13 @@ export function exportTasks(tasks: TTask[]) {
 }
 
 export function loadTasks(): TTask[] {
-    const data: unknown = JSON.parse(
-        localStorage.getItem(STORAGE_KEY)
-    );
+    const item = localStorage.getItem(STORAGE_KEY);
+
+    if (!item) {
+        return [];
+    }
+
+    const data: unknown = JSON.parse(item);
 
     if (Array.isArray(data)) {
         return data as TTask[];

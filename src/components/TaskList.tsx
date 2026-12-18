@@ -1,5 +1,4 @@
 import { useTasks } from "../hooks/useTask";
-import type { TTask } from "../types/task";
 import TaskItem from "./TaskItem"
 
 export default function TaskList() {

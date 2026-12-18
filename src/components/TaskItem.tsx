@@ -8,7 +8,7 @@ type TTaskItemProps = {
 }
 
 export default function TaskItem({index, task}: TTaskItemProps) {
-    const {toggleTask, deleteTask, updateTask, tasks} = useTasks();
+    const {toggleTask, deleteTask, updateTask} = useTasks();
 
     const [editMode, setEditMode] = useState(false);
 

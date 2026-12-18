@@ -2,7 +2,6 @@ import Dashboard from "./components/Dashboard";
 import TaskForm from "./components/TaskForm";
 import TaskList from "./components/TaskList";
 import TaskProvider from "./context/TaskContext";
-import { useTasks } from "./hooks/useTask";
 
 function TaskBoard() {
     return (
